@@ -21,9 +21,11 @@ Groups individual packets into connection flows to track duration, packet counts
 ### 4. Alert System (`alert_system.py`)
 Logs structured JSON threat alerts (`logs/alerts.jsonl`) and escalates high-confidence detections for live display on the Streamlit dashboard.
 
+
+
 ## Documentation
 
-📄 [Read the full paper (PDF)](Design_and_Validation_of_a_Hybrid_SignatureAnomaly_Based_Network.pdf)
+📄 [View PDF](Design_and_Validation_of_a_Hybrid_SignatureAnomaly_Based_Network.pdf) | ⬇️ [Download PDF](https://github.com/souadha986/Intrsion_detection_system-network_based-/raw/main/Design_and_Validation_of_a_Hybrid_SignatureAnomaly_Based_Network.pdf)
 
 ## Authors
 
