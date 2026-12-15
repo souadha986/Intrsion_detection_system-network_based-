@@ -24,6 +24,12 @@ Anomaly-Based: Evaluates flow features using an Isolation Forest model trained o
 Alert System (alert_system.py)
 Logs structured JSON threat alerts (logs/alerts.jsonl) and escalates high-confidence detections for live display on the Streamlit dashboard.
 
+For more information you can see Design_and_Validation_of_a_Hybrid_SignatureAnomaly_Based_Network.pdf
 
+
+BY:
+Hamsas Souad Nour El Houda.
+Tazouta Balkis.
+Boumahdi Rabab.
 
 
